@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><script>window.__resources = {"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js": "../assets/d949f1c3687aedad.js", "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js": "../assets/35f4f974f4b2bcd4.js"};</script><style data-dc-design-system-vars="">@layer{:root{--surface-100:#eef0ec;--surface-200:#dfe6df;--ink:#172c23;--ink-muted:#3f5a4b;--gold:#7a5a1f;--line:#496857;--focus-ring:#172c23;--action:#1a3028;--on-action:#eef0ec;--forest-900:#172c23;--forest-700:#384838;--sage-500:#496857;--seafoam-300:#809d8e;--mist-200:#a1c7bb;--moon-100:#ede2c8;--ochre-500:#a37c3f;--clay-400:#b28359;--walnut-600:#7e543a;--walnut-800:#5c3925;--rust-600:#89442c;--charcoal-800:#32302b;--charcoal-700:#403e39;--space-2:8px;--space-4:16px;--space-6:32px;--space-8:64px;--radius-none:0;--radius-sm:2px;--radius-full:50%;--font-display:"Noto Serif TC", "Source Han Serif TC", "Songti TC", serif;--font-sans:"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;--text-title-xl:300 64px/1.1 var(--font-display);--text-title-lg:300 40px/1.2 var(--font-display);--text-body:400 16px/1.75 var(--font-sans);--text-caption:400 13px/1.6 var(--font-sans);--text-eyebrow-en:300 12px/1.5 var(--font-sans);}}</style>
+
+
+<meta charset="utf-8">
+<title>19 劉立詳｜單車即時危險偵測與地圖熱點分析系統</title>
+<script defer src="../assets/c5641fe7ee97b070.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 2245px; height: 3179px; position: relative; overflow: hidden; background: #ffffff; color: #172c23; font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;">
+
+  <!-- 主圖 -->
+  <div style="position: absolute; left: 0; top: 0; width: 2245px; height: 860px; overflow: hidden; background: #ffffff;"><img src="../assets/452ba28b3d715570.webp" alt="SafeWay 系統架構與資料流" style="position: absolute; left: 0; top: 0; width: 2245px; height: 880px;"></div>
+  <svg sc-camel-view-box="0 0 600 90" width="2245" height="340" sc-camel-preserve-aspect-ratio="none" aria-hidden="true" style="position: absolute; left: 0; top: 540px;">
+    <path d="M0 40 C50 36 100 46 150 67 L0 80 Z" fill="#2f4638"></path>
+    <path d="M380 76 C430 40 500 14 600 4 L600 80 Z" fill="#6a776a"></path>
+    <path d="M0 70 C150 62 300 72 450 66 C520 63 570 64 600 66 L600 90 L0 90 Z" fill="#9ccbb2"></path>
+    <path d="M250 90 C262 80 270 73 282 68 L300 68 C296 75 300 82 316 90 Z" fill="#9fc3cc"></path>
+    <path d="M470 90 C520 70 560 58 600 54 L600 90 Z" fill="#203528"></path>
+    <path d="M0 80 C120 74 230 88 340 86 C450 84 540 76 600 78 L600 90 L0 90 Z" fill="#ffffff"></path>
+  </svg>
+  
+
+  <!-- 頁首 -->
+  <div style="position: absolute; left: 76px; top: 76px; right: 76px; display: flex; justify-content: space-between; align-items: center;">
+    <div style="background: #2f4638; color: #ffffff; padding: 14px 30px; font-size: 43px; font-weight: 700; letter-spacing: 0.06em;">第二屆縱谷跨域書院畢業專題成果展</div>
+    <div style="background: #ffffff; padding: 12px 24px; font-family: 'Noto Serif TC', serif; font-size: 32px; font-weight: 600; letter-spacing: 0.2em; line-height: 1.25;">山谷裡的<br>造物所</div>
+  </div>
+
+  <!-- 標題區＋內文（同一欄：標題若多換一行，內文區自動讓位） -->
+  <div style="position: absolute; left: 76px; top: 880px; width: 2093px; height: 2085px; display: flex; flex-direction: column;">
+  <div style="flex: none; display: flex; flex-direction: column; gap: 14px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 32px;">
+      <div style="display: flex; align-items: center; gap: 20px; flex-shrink: 0;">
+        <div style="background: #2e5a66; color: #ffffff; padding: 6px 22px; font-size: 32px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.45;">觀測站</div>
+        <div style="font-size: 32px; font-weight: 500; line-height: 1.45; color: #2e5a66;">在風起以前，讀懂訊號</div>
+      </div>
+      <div style="font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50; text-align: right;">圖 1：SafeWay 系統架構與資料流</div>
+    </div>
+    <h1 style="margin: 0; font-size: 53px; font-weight: 900; line-height: 1.25; color: #111a15;">單車即時危險偵測與地圖熱點分析系統</h1>
+    <div style="font-size: 43px; font-weight: 500; line-height: 1.35;">花蓮道路坑洞與流浪狗分布分析</div>
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 40px; padding-top: 16px; border-top: 3px solid #2e5a66;">
+      <div style="font-size: 32px; line-height: 1.45;">縱谷跨域書院學士學位學程　劉立詳</div>
+      <div style="font-size: 32px; font-weight: 500; line-height: 1.45; flex-shrink: 0;">指導老師：張蘭石 教授</div>
+    </div>
+  </div>
+
+  <!-- 內文 -->
+  <div style="flex: 1 1 0px; min-height: 0; margin-top: 44px; display: flex; flex-direction: column; gap: 36px;">
+    <p style="flex: none; margin: 0; font-size: 32px; font-weight: 500; line-height: 1.5; text-align: justify; background: #dde9eb; padding: 14px 30px;">SafeWay 是以 ESP32-S3 打造的智慧自行車尾燈，騎乘時同步記錄車後影像與 GPS 座標，回站後由伺服器辨識坑洞與流浪狗，畫成分布地圖。</p>
+    <div style="flex: 1 1 0px; min-height: 0; display: flex; gap: 56px;">
+      <div style="flex: none; width: 1078px; display: flex; flex-direction: column;">
+<div style="flex: none; margin-top: 0px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">動機與目的</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">花蓮道路夜間照明不足、坑洞修補不易，又常有流浪狗出沒，但這些位置缺乏系統紀錄。團隊市調 20 份問卷中有 13 人最重視行車紀錄與視覺辨識，因此讓尾燈同時成為移動式的道路感測器。</p>
+</div>
+<div style="flex: none; margin-top: 28px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">方法／創作過程</h2>
+<div style="display: flex; gap: 14px; margin-top: 0px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">1</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;">整合鏡頭、GPS、IMU 與方向燈，每 2 公尺存一張照片</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">2</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;">回到站點再批次上傳，車機不需行動網路</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">3</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;">伺服器以 YOLO11n 模型辨識坑洞與流浪狗</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">4</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;">依座標分群與統計檢定，產生坑洞地圖與流浪狗熱點</div></div>
+</div>
+<div style="flex: 1 1 0px; min-height: 0; margin-top: 32px; position: relative; overflow: hidden; background: #dde9eb;"><img src="../assets/1df6ad13c681b77b.webp" alt="模擬：坑洞地圖逐版優化" style="position: absolute; left: 20px; top: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain;"></div>
+<div style="flex: none; margin-top: 8px; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">圖 2：模擬：坑洞地圖逐版優化</div>
+      </div>
+      <div style="flex: 1 1 0px; min-width: 0; display: flex; flex-direction: column;">
+<div style="flex: 1 1 0px; min-height: 0; margin-top: 0px; position: relative; overflow: hidden; background: #dde9eb;"><img src="../assets/d4472af484172956.webp" alt="模擬：流浪狗熱點判定方法比較" style="position: absolute; left: 20px; top: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain;"></div>
+<div style="flex: none; margin-top: 8px; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">圖 3：模擬：流浪狗熱點判定方法比較</div>
+<div style="flex: none; margin-top: 32px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">成果／作品內容</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">完成尾燈原型、伺服器與手機 App，辨識模型對坑洞與狗的召回率為 0.81 與 0.74。模擬 60 趟騎乘，坑洞地圖的精確率與召回率皆約 0.9；急煞與碰撞偵測召回率由不到 7% 提升至九成以上。</p>
+</div>
+<div style="flex: none; margin-top: 28px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">結論／反思</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">尾燈不只照明，也能在日常騎乘中累積路況資料。目前成果多來自模擬，下一步將以實車資料校正參數、用花蓮實拍影像微調模型，並將資料提供給道路養護單位。</p>
+</div>
+      </div>
+    </div>
+    <div style="flex: none; display: flex; flex-direction: column; gap: 8px;">
+      <div style="height: 270px; position: relative; overflow: hidden;"><img src="../assets/153d4c1547bce9e7.webp" alt="裝在單車座管上的智慧尾燈" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%;"></div>
+      <div style="flex: none; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">SafeWay 智慧尾燈示意圖</div>
+    </div>
+  </div>
+  </div>
+
+  <!-- 頁尾 -->
+  <div style="position: absolute; left: 0; bottom: 0; width: 2245px; height: 170px; box-sizing: border-box; padding: 0 76px 24px; background: #2e5a66; color: #ffffff; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+    <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+      <div style="font-size: 32px; font-weight: 500;">關鍵字：智慧尾燈、影像辨識、道路坑洞、流浪狗、群眾感測</div>
+      
+    </div>
+    <div style="display: flex; align-items: center; gap: 32px; flex-shrink: 0;">
+      <div style="font-size: 32px; font-weight: 500;">編號：19</div>
+      <div style="width: 110px; height: 110px; background: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 27px; font-weight: 700; color: #2e5a66;">QR</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:2245,&quot;height&quot;:3179}}">
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+
+
+</body></html>

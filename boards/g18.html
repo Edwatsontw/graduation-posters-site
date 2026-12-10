@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><script>window.__resources = {"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js": "../assets/d949f1c3687aedad.js", "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js": "../assets/35f4f974f4b2bcd4.js"};</script><style data-dc-design-system-vars="">@layer{:root{--surface-100:#eef0ec;--surface-200:#dfe6df;--ink:#172c23;--ink-muted:#3f5a4b;--gold:#7a5a1f;--line:#496857;--focus-ring:#172c23;--action:#1a3028;--on-action:#eef0ec;--forest-900:#172c23;--forest-700:#384838;--sage-500:#496857;--seafoam-300:#809d8e;--mist-200:#a1c7bb;--moon-100:#ede2c8;--ochre-500:#a37c3f;--clay-400:#b28359;--walnut-600:#7e543a;--walnut-800:#5c3925;--rust-600:#89442c;--charcoal-800:#32302b;--charcoal-700:#403e39;--space-2:8px;--space-4:16px;--space-6:32px;--space-8:64px;--radius-none:0;--radius-sm:2px;--radius-full:50%;--font-display:"Noto Serif TC", "Source Han Serif TC", "Songti TC", serif;--font-sans:"Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;--text-title-xl:300 64px/1.1 var(--font-display);--text-title-lg:300 40px/1.2 var(--font-display);--text-body:400 16px/1.75 var(--font-sans);--text-caption:400 13px/1.6 var(--font-sans);--text-eyebrow-en:300 12px/1.5 var(--font-sans);}}</style>
+
+
+<meta charset="utf-8">
+<title>18 劉上恩｜基於 Google Gemini 之自動化金融輿情分析系統</title>
+<script defer src="../assets/c5641fe7ee97b070.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 2245px; height: 3179px; position: relative; overflow: hidden; background: #ffffff; color: #172c23; font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;">
+
+  <!-- 主圖 -->
+  <div style="position: absolute; left: 0; top: 0; width: 2245px; height: 860px; overflow: hidden; background: #ffffff;"><img src="../assets/086b351ae61764a1.webp" alt="研究流程說明圖" style="position: absolute; left: 827px; top: 190px; width: 592px; height: 540px; object-fit: contain;"></div>
+  <svg sc-camel-view-box="0 0 600 90" width="2245" height="340" sc-camel-preserve-aspect-ratio="none" aria-hidden="true" style="position: absolute; left: 0; top: 540px;">
+    <path d="M0 40 C50 36 100 46 150 67 L0 80 Z" fill="#2f4638"></path>
+    <path d="M380 76 C430 40 500 14 600 4 L600 80 Z" fill="#6a776a"></path>
+    <path d="M0 70 C150 62 300 72 450 66 C520 63 570 64 600 66 L600 90 L0 90 Z" fill="#9ccbb2"></path>
+    <path d="M250 90 C262 80 270 73 282 68 L300 68 C296 75 300 82 316 90 Z" fill="#9fc3cc"></path>
+    <path d="M470 90 C520 70 560 58 600 54 L600 90 Z" fill="#203528"></path>
+    <path d="M0 80 C120 74 230 88 340 86 C450 84 540 76 600 78 L600 90 L0 90 Z" fill="#ffffff"></path>
+  </svg>
+  
+
+  <!-- 頁首 -->
+  <div style="position: absolute; left: 76px; top: 76px; right: 76px; display: flex; justify-content: space-between; align-items: center;">
+    <div style="background: #2f4638; color: #ffffff; padding: 14px 30px; font-size: 43px; font-weight: 700; letter-spacing: 0.06em;">第二屆縱谷跨域書院畢業專題成果展</div>
+    <div style="background: #ffffff; padding: 12px 24px; font-family: 'Noto Serif TC', serif; font-size: 32px; font-weight: 600; letter-spacing: 0.2em; line-height: 1.25;">山谷裡的<br>造物所</div>
+  </div>
+
+  <!-- 標題區＋內文（同一欄：標題若多換一行，內文區自動讓位） -->
+  <div style="position: absolute; left: 76px; top: 880px; width: 2093px; height: 2085px; display: flex; flex-direction: column;">
+  <div style="flex: none; display: flex; flex-direction: column; gap: 14px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 32px;">
+      <div style="display: flex; align-items: center; gap: 20px; flex-shrink: 0;">
+        <div style="background: #2e5a66; color: #ffffff; padding: 6px 22px; font-size: 32px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.45;">觀測站</div>
+        <div style="font-size: 32px; font-weight: 500; line-height: 1.45; color: #2e5a66;">在風起以前，讀懂訊號</div>
+      </div>
+      <div style="font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50; text-align: right;">圖 1：研究流程說明圖</div>
+    </div>
+    <h1 style="margin: 0; font-size: 53px; font-weight: 900; line-height: 1.25; color: #111a15;">基於 Google Gemini 之自動化金融輿情分析系統</h1>
+    <div style="font-size: 43px; font-weight: 500; line-height: 1.35;">考量反諷語境與動態關注度之實證研究</div>
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 40px; padding-top: 16px; border-top: 3px solid #2e5a66;">
+      <div style="font-size: 32px; line-height: 1.45;">縱谷跨域書院學士學位學程　劉上恩</div>
+      <div style="font-size: 32px; font-weight: 500; line-height: 1.45; flex-shrink: 0;">指導老師：蕭朝興 教授</div>
+    </div>
+  </div>
+
+  <!-- 內文 -->
+  <div style="flex: 1 1 0px; min-height: 0; margin-top: 44px; display: flex; flex-direction: column; gap: 36px;">
+    <p style="flex: none; margin: 0; font-size: 32px; font-weight: 500; line-height: 1.5; text-align: justify; background: #dde9eb; padding: 14px 30px;">本研究運用大型語言模型建構臺股社群情緒指標，透過面板資料迴歸分析，探討市場情緒、投資人關注度與系統性風險之交互關係，並驗證情緒指標之市場預測能力。</p>
+    <div style="flex: 1 1 0px; min-height: 0; display: flex; gap: 56px;">
+      <div style="flex: none; width: 1138px; display: flex; flex-direction: column;">
+<div style="flex: none; margin-top: 0px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">動機與目的</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">臺股散戶交易占比高，社群情緒對市場波動具有重要影響。然而，傳統文本分析方法難以辨識反諷及高語境語意，且既有研究鮮少整合情緒、關注度與市場風險。因此，本研究導入大型語言模型，以探討三者之動態交互關係。</p>
+</div>
+<div style="flex: none; margin-top: 28px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">方法／創作過程</h2>
+<div style="display: flex; gap: 14px; margin-top: 0px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">1</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;"><span style="font-weight: 700; color: #2e5a66;">資料蒐集：</span>以 Python擷取2025年PTT文本及金融資料，動態篩選前30大熱門股</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">2</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;"><span style="font-weight: 700; color: #2e5a66;">情緒分析：</span>運用語言模型判讀語意，依推文數建構情緒指標</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">3</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;"><span style="font-weight: 700; color: #2e5a66;">變數建構：</span>量化個股報酬、異常搜尋量及市場風險</div></div>
+<div style="display: flex; gap: 14px; margin-top: 6px;"><div style="flex: none; width: 42px; height: 42px; margin: 3px 8px 0 0; border-radius: 50%; background: #2e5a66; color: #ffffff; font-size: 27px; font-weight: 700; display: flex; align-items: center; justify-content: center;">4</div><div style="flex: 1 1 0px; min-width: 0; font-size: 32px; line-height: 1.5; text-align: justify;"><span style="font-weight: 700; color: #2e5a66;">實證分析：</span>採面板資料迴歸檢驗交互作用及市場情境差異</div></div>
+</div>
+<div style="flex: 959 1 959px; min-height: 0; margin-top: 32px; display: flex; gap: 24px;"><div style="flex: 1138 1 0px; min-width: 0; position: relative; overflow: hidden; background: #dde9eb;"><img src="../assets/389ee8aa21cd3894.webp" alt="軟體架構圖" style="position: absolute; left: 20px; top: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain;"></div></div>
+<div style="flex: none; margin-top: 8px; display: flex; gap: 24px;"><div style="flex: 1138 1 0px; min-width: 0; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">圖 2：軟體架構圖</div></div>
+      </div>
+      <div style="flex: 1 1 0px; min-width: 0; display: flex; flex-direction: column;">
+<div style="flex: none; margin-top: 0px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">成果／作品內容</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">本研究完成自動化爬蟲系統，串接 FinMind API 取得股價資料，採用 Gemini 3 Flash 進行情緒分析，並完成系統部署。透過 D3.js 實現分析結果視覺化，同時探討情緒指標與 VIX、ASVI 之關聯性</p>
+</div>
+<div style="flex: none; margin-top: 28px;">
+<h2 style="margin: 0 0 8px; font-size: 48px; font-weight: 700; line-height: 1.25; color: #2e5a66;">結論／反思</h2>
+<p style="margin: 0px 0 0; font-size: 32px; line-height: 1.5; text-align: justify;">本研究運用LLM探討文本情緒與金融市場之關聯，惟歷史回測尚不足以支持實際交易策略，資料清洗與特徵萃取仍有優化空間，並展現AI於金融分析領域之應用潛力。</p>
+</div>
+<div style="flex: 467 1 467px; min-height: 0; margin-top: 32px; display: flex; gap: 24px;"><div style="flex: 899 1 0px; min-width: 0; position: relative; overflow: hidden; background: #dde9eb;"><img src="../assets/bacfb794a82ed185.webp" alt="系統前端畫面-Landing Page" style="position: absolute; left: 20px; top: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain;"></div></div>
+<div style="flex: none; margin-top: 8px; display: flex; gap: 24px;"><div style="flex: 899 1 0px; min-width: 0; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">圖 3：系統前端畫面-Landing Page</div></div>
+<div style="flex: 480 1 480px; min-height: 0; margin-top: 32px; display: flex; gap: 24px;"><div style="flex: 899 1 0px; min-width: 0; position: relative; overflow: hidden; background: #dde9eb;"><img src="../assets/662408e123285062.webp" alt="系統前端畫面-分析儀錶板" style="position: absolute; left: 20px; top: 20px; width: calc(100% - 40px); height: calc(100% - 40px); object-fit: contain;"></div></div>
+<div style="flex: none; margin-top: 8px; display: flex; gap: 24px;"><div style="flex: 899 1 0px; min-width: 0; font-size: 27px; font-weight: 500; line-height: 1.4; color: #4f5f50;">圖 4：系統前端畫面-分析儀錶板</div></div>
+      </div>
+    </div>
+    
+  </div>
+  </div>
+
+  <!-- 頁尾 -->
+  <div style="position: absolute; left: 0; bottom: 0; width: 2245px; height: 170px; box-sizing: border-box; padding: 0 76px 24px; background: #2e5a66; color: #ffffff; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+    <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+      <div style="font-size: 32px; font-weight: 500;">關鍵字：投資人情緒、大型語言模型、投資人關注度</div>
+      
+    </div>
+    <div style="display: flex; align-items: center; gap: 32px; flex-shrink: 0;">
+      <div style="font-size: 32px; font-weight: 500;">編號：18</div>
+      <div style="width: 110px; height: 110px; background: #ffffff; display: flex; align-items: center; justify-content: center;"><svg sc-camel-view-box="0 0 33 33" width="88" height="88" shape-rendering="crispEdges" role="img" aria-label="作品連結 QR 碼"><path fill="#000000" d="M0 0h7v1h-7zM8 0h2v1h-2zM14 0h1v1h-1zM16 0h1v1h-1zM18 0h3v1h-3zM23 0h1v1h-1zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h3v1h-3zM14 1h1v1h-1zM16 1h3v1h-3zM21 1h4v1h-4zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM12 2h2v1h-2zM16 2h1v1h-1zM18 2h1v1h-1zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h4v1h-4zM17 3h1v1h-1zM22 3h3v1h-3zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM17 4h3v1h-3zM21 4h2v1h-2zM24 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM13 5h2v1h-2zM18 5h3v1h-3zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h4v1h-4zM14 7h7v1h-7zM22 7h1v1h-1zM24 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM11 8h1v1h-1zM14 8h5v1h-5zM20 8h2v1h-2zM26 8h1v1h-1zM29 8h1v1h-1zM31 8h2v1h-2zM2 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h4v1h-4zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h2v1h-2zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h2v1h-2zM16 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM25 10h1v1h-1zM27 10h3v1h-3zM31 10h2v1h-2zM0 11h3v1h-3zM8 11h2v1h-2zM11 11h2v1h-2zM15 11h2v1h-2zM19 11h2v1h-2zM22 11h1v1h-1zM24 11h4v1h-4zM29 11h1v1h-1zM32 11h1v1h-1zM0 12h4v1h-4zM6 12h4v1h-4zM11 12h1v1h-1zM14 12h2v1h-2zM17 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h3v1h-3zM1 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM14 13h2v1h-2zM17 13h3v1h-3zM24 13h1v1h-1zM27 13h1v1h-1zM29 13h3v1h-3zM0 14h1v1h-1zM2 14h2v1h-2zM5 14h3v1h-3zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h2v1h-2zM16 14h1v1h-1zM19 14h1v1h-1zM24 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM7 15h1v1h-1zM11 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h2v1h-2zM25 15h2v1h-2zM29 15h2v1h-2zM0 16h1v1h-1zM5 16h2v1h-2zM8 16h1v1h-1zM11 16h2v1h-2zM14 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h3v1h-3zM24 16h3v1h-3zM28 16h3v1h-3zM0 17h1v1h-1zM3 17h3v1h-3zM8 17h1v1h-1zM12 17h2v1h-2zM15 17h1v1h-1zM18 17h1v1h-1zM20 17h5v1h-5zM26 17h1v1h-1zM28 17h2v1h-2zM32 17h1v1h-1zM0 18h1v1h-1zM3 18h4v1h-4zM10 18h2v1h-2zM13 18h1v1h-1zM15 18h4v1h-4zM24 18h5v1h-5zM30 18h2v1h-2zM0 19h2v1h-2zM3 19h3v1h-3zM8 19h5v1h-5zM14 19h1v1h-1zM16 19h5v1h-5zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM0 20h1v1h-1zM5 20h4v1h-4zM10 20h1v1h-1zM12 20h2v1h-2zM15 20h1v1h-1zM17 20h1v1h-1zM19 20h5v1h-5zM29 20h2v1h-2zM32 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM4 21h2v1h-2zM7 21h2v1h-2zM10 21h2v1h-2zM16 21h1v1h-1zM18 21h3v1h-3zM23 21h2v1h-2zM26 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM5 22h2v1h-2zM8 22h2v1h-2zM12 22h2v1h-2zM16 22h1v1h-1zM21 22h4v1h-4zM26 22h3v1h-3zM31 22h2v1h-2zM1 23h1v1h-1zM3 23h1v1h-1zM10 23h1v1h-1zM13 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM24 23h1v1h-1zM26 23h4v1h-4zM31 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM11 24h2v1h-2zM14 24h2v1h-2zM17 24h1v1h-1zM19 24h2v1h-2zM22 24h1v1h-1zM24 24h5v1h-5zM31 24h2v1h-2zM8 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM19 25h1v1h-1zM21 25h4v1h-4zM28 25h2v1h-2zM0 26h7v1h-7zM8 26h1v1h-1zM10 26h1v1h-1zM13 26h2v1h-2zM16 26h6v1h-6zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h2v1h-2zM12 27h1v1h-1zM14 27h2v1h-2zM18 27h1v1h-1zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h4v1h-4zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM9 28h1v1h-1zM11 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM18 28h11v1h-11zM30 28h3v1h-3zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h4v1h-4zM20 29h1v1h-1zM23 29h1v1h-1zM27 29h1v1h-1zM29 29h2v1h-2zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h5v1h-5zM14 30h2v1h-2zM17 30h2v1h-2zM20 30h5v1h-5zM26 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM11 31h3v1h-3zM16 31h4v1h-4zM24 31h1v1h-1zM27 31h2v1h-2zM32 31h1v1h-1zM0 32h7v1h-7zM8 32h2v1h-2zM11 32h2v1h-2zM14 32h1v1h-1zM16 32h4v1h-4zM21 32h3v1h-3zM28 32h1v1h-1zM30 32h1v1h-1z"></path></svg></div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:2245,&quot;height&quot;:3179}}">
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+
+
+</body></html>
